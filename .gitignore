@@ -1,0 +1,25 @@
+﻿# IntelliJ
+.idea/
+*.iml
+
+# Maven/Gradle build
+target/
+build/
+out/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+application-local.properties
+application-local.yml
+
+# Node (if exists)
+node_modules/
+dist/
+.vite/
